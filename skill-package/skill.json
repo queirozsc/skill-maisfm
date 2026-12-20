@@ -11,20 +11,31 @@
             "Alexa, tocar Mais FM",
             "Alexa, pedir para Mais FM tocar a rádio"
           ],
-          "keywords": ["rádio", "mais fm", "são luís", "maranhão", "webrádio"],
-          "smallIconUri": "https://EXAMPLE.invalid/icon-108.png",
-          "largeIconUri": "https://EXAMPLE.invalid/icon-512.png"
+          "keywords": [
+            "rádio",
+            "mais fm",
+            "são luís",
+            "maranhão",
+            "webrádio"
+          ],
+          "smallIconUri": "https://raw.githubusercontent.com/queirozsc/skill-maisfm/main/assets/icon-108.png",
+          "largeIconUri": "https://raw.githubusercontent.com/queirozsc/skill-maisfm/main/assets/icon-512.png"
         }
       },
       "isAvailableWorldwide": false,
-      "distributionCountries": ["BR"],
+      "distributionCountries": [
+        "BR"
+      ],
       "testingInstructions": "Diga 'Alexa, abrir Mais FM' para iniciar a transmissão ao vivo. 'Alexa, pare' interrompe.",
-      "category": "MUSIC_AND_AUDIO_STREAMING"
+      "category": "STREAMING_SERVICE"
     },
     "apis": {
       "custom": {
-        "endpoint": { "uri": "ask-custom-skill-maisfm-default" },
-        "interfaces": [{ "type": "AUDIO_PLAYER" }]
+        "interfaces": [
+          {
+            "type": "AUDIO_PLAYER"
+          }
+        ]
       }
     },
     "manifestVersion": "1.0",
